@@ -33,9 +33,10 @@ A structured experimental study comparing **ResNet50**, **DenseNet121**, and **E
 |   └── utils
 |   └── config.py
 └── datasets/
-    ├── train/
-    │   ├── class_1/
-    │   └── ...
+    │ ├── class_1/
+    |     └── images
+    │ └── class_2/
+    |     └── images
     └...
 ```
 
