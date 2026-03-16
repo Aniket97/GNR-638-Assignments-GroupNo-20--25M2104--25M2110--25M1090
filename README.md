@@ -1,4 +1,4 @@
-# GNR638: Pre-trained CNN Representation Transfer and Robustness Analysis
+# GNR638: Pre-trained CNN Representation Transfer and Robustness Analysis (ASSINGMENT 2)
 
 A structured experimental study comparing **ResNet50**, **DenseNet121**, and **EfficientNet-B0** pretrained on ImageNet, evaluated on the **Aerial Images Dataset (AID)** for 30-class scene classification. The assignment covers transfer learning, fine-tuning strategies, few-shot robustness, corruption robustness, and layer-wise feature probing.
 
